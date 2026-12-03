@@ -19,24 +19,24 @@ You need Node.js 22 or newer (the version in `.nvmrc` is what CI uses).
 ```bash
 git clone https://github.com/viztfxyz/handcart.git
 cd handcart
-npm install
-npm run check        # lint + typecheck + tests
+pnpm install
+pnpm run check        # lint + typecheck + tests
 ```
 
 Run the CLI and MCP server from source:
 
 ```bash
-npm run dev -- search milk -p 560034
-npm run mcp
+pnpm run dev -- search milk -p 560034
+pnpm run mcp
 ```
 
 To try MCP tool changes in an agent without building, point its MCP config at
-`npx tsx src/bin/handcart-mcp.ts` (what `npm run mcp` runs) with the repo root as its working directory.
+`pnpm exec tsx src/bin/handcart-mcp.ts` (what `pnpm run mcp` runs) with the repo root as its working directory.
 
 Use separate session files while developing so you don't disturb your everyday logins:
 
 ```bash
-BLINKIT_SESSION=/tmp/blinkit-dev.json ZEPTO_COOKIES=/tmp/zepto-dev.cookies npm run dev -- location 560034
+BLINKIT_SESSION=/tmp/blinkit-dev.json ZEPTO_COOKIES=/tmp/zepto-dev.cookies pnpm run dev -- location 560034
 ```
 
 ## Making changes
@@ -45,8 +45,8 @@ BLINKIT_SESSION=/tmp/blinkit-dev.json ZEPTO_COOKIES=/tmp/zepto-dev.cookies npm r
 2. Keep changes focused: one fix or feature per pull request.
 3. Add or update tests in `test/` for logic you change. Tests must not hit the network: stub the platform client or
    `fetch` as the existing tests do.
-4. Run `npm run format` to apply formatting, and `npm run check` before pushing. If you touch
-   `src/core/match.ts`, also run `npm run bench:match`.
+4. Run `pnpm run format` to apply formatting, and `pnpm run check` before pushing. If you touch
+   `src/core/match.ts`, also run `pnpm run bench:match`.
 5. Open the pull request with a [Conventional Commit](#commit-messages) title and fill in the template.
    The changelog is written from it automatically.
 
@@ -73,17 +73,17 @@ once against the registry and pick it up automatically.
 
 ### Scripts
 
-| Script                  | Purpose                       |
-| ----------------------- | ----------------------------- |
-| `npm run dev -- <args>` | CLI from source (tsx)         |
-| `npm run mcp`           | MCP server from source        |
-| `npm test`              | Vitest                        |
-| `npm run bench:match`   | Matcher precision/recall gate |
-| `npm run typecheck`     | Type-check `src/` and `test/` |
-| `npm run build`         | Compile to `dist/`            |
-| `npm run lint`          | Biome lint + format check     |
-| `npm run format`        | Apply Biome fixes/formatting  |
-| `npm run check`         | Lint, typecheck and tests     |
+| Script                   | Purpose                       |
+| ------------------------ | ----------------------------- |
+| `pnpm run dev -- <args>` | CLI from source (tsx)         |
+| `pnpm run mcp`           | MCP server from source        |
+| `pnpm test`              | Vitest                        |
+| `pnpm run bench:match`   | Matcher precision/recall gate |
+| `pnpm run typecheck`     | Type-check `src/` and `test/` |
+| `pnpm run build`         | Compile to `dist/`            |
+| `pnpm run lint`          | Biome lint + format check     |
+| `pnpm run format`        | Apply Biome fixes/formatting  |
+| `pnpm run check`         | Lint, typecheck and tests     |
 
 ### Guidelines
 

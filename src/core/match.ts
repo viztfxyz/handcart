@@ -6,7 +6,7 @@
  *   1. quantity gate (hard)  2. brand gate (hard)  3. weighted score  4. mutual-best 1:1
  *
  * Measured on the 1,200-product corpus in test/fixtures/match/ at 97.1% precision and
- * 97.1% recall; `npm run bench:match` is the gate that keeps the weights honest.
+ * 97.1% recall; `pnpm run bench:match` is the gate that keeps the weights honest.
  *
  * Measured and rejected, so nobody re-adds them:
  *   - title similarity alone (jaccard/dice/overlap/idf/trigram/levenshtein): 70.9-81.3% F1
@@ -339,14 +339,14 @@ export const WEIGHTS = {
 
 /**
  * Pairs at or above this score may group. 0.36 gives 97.1% precision and 97.1% recall on
- * the fixture corpus; `npm run bench:match` prints the neighbouring thresholds.
+ * the fixture corpus; `pnpm run bench:match` prints the neighbouring thresholds.
  */
 export const THRESHOLD = 0.36;
 
 /**
  * Below this score a merge is reported as `confident: false` (still grouped, not split).
  * 0.65 flags every known false positive at the cost of ~1 in 8 correct merges; see
- * `npm run bench:match`.
+ * `pnpm run bench:match`.
  */
 export const CONFIDENT_FLOOR = 0.65;
 

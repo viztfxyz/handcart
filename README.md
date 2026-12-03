@@ -145,8 +145,8 @@ no dependencies, no model and no network, in under a millisecond:
 4. **Mutual-best assignment**, so each product claims at most one counterpart on another platform.
 
 Measured against 1,200 real products captured from both platforms over 30 queries, hand-labelled, in
-`test/fixtures/match/`: **97.1% precision, 97.1% recall**. `npm run bench:match` reproduces it, and it
-and `npm test` fail below 97% precision or 95% recall. Every remaining mistake is marked `[uncertain match]`.
+`test/fixtures/match/`: **97.1% precision, 97.1% recall**. `pnpm run bench:match` reproduces it, and it
+and `pnpm test` fail below 97% precision or 95% recall. Every remaining mistake is marked `[uncertain match]`.
 
 ## MCP server (Claude, Cursor, Grok…)
 
@@ -231,7 +231,7 @@ Run `handcart doctor` first — it names the command that fixes each `✗`.
 
 ## Development
 
-Project layout, scripts and how to run from source (`npm run dev`, `npm run mcp`) are in [CONTRIBUTING.md](CONTRIBUTING.md).
+Project layout, scripts and how to run from source (`pnpm run dev`, `pnpm run mcp`) are in [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Contributing
 

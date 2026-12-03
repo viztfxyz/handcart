@@ -8,7 +8,7 @@
 
 ## Checklist
 
-- [ ] `npm run check` passes (lint, typecheck, tests)
+- [ ] `pnpm run check` passes (lint, typecheck, tests)
 - [ ] Tests added or updated for changed logic
 - [ ] PR title follows [Conventional Commits](https://www.conventionalcommits.org) (`feat:`, `fix:`, …); it becomes the changelog entry
 - [ ] README updated if users will notice the change

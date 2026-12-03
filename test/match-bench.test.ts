@@ -3,7 +3,7 @@ import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 import { group, type TaggedProduct } from "../src/core/match.js";
 
-// The same gate as `npm run bench:match`, so `npm test` holds the README's numbers.
+// The same gate as `pnpm run bench:match`, so `pnpm test` holds the README's numbers.
 const FIXTURES = join(import.meta.dirname, "fixtures/match");
 const read = (file: string) => JSON.parse(readFileSync(join(FIXTURES, file), "utf8"));
 

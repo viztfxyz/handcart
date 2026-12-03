@@ -2,13 +2,13 @@
 /**
  * Benchmark src/core/match.ts against the captured corpus in test/fixtures/match/.
  *
- * Run with `npm run bench:match`. Needs a Node that strips TypeScript types on import
- * (>= 22.18); otherwise run it as `npx tsx scripts/bench-match.mjs`.
+ * Run with `pnpm run bench:match`. Needs a Node that strips TypeScript types on import
+ * (>= 22.18); otherwise run it as `pnpm exec tsx scripts/bench-match.mjs`.
  *
  * corpus.json holds each query's search results per platform; labels.json lists, per
  * query, the hand-labelled true matches as ["blinkit:<id>", "zepto:<id>"] pairs. A pair
  * is judged within its query, since the same two products can show up under several.
- * test/match-bench.test.ts enforces the same gate in `npm test`.
+ * test/match-bench.test.ts enforces the same gate in `pnpm test`.
  */
 import { readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
